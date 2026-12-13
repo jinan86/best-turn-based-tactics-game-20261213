@@ -4,6 +4,8 @@
 ![rank](https://make.fun/badge/best-turn-based-tactics-game-20261213-1600/jinan86/best-turn-based-tactics-game-20261213/rank.svg)
 ![reward](https://make.fun/badge/best-turn-based-tactics-game-20261213-1600/jinan86/best-turn-based-tactics-game-20261213/reward.svg)
 
+Entry for [Make the best turn-based tactics game](https://make.fun/bounty/best-turn-based-tactics-game-20261213-1600) on [make.fun](https://make.fun/c/best-turn-based-tactics-game-20261213-1600).
+
 An original turn-based tactics game. Five lantern wardens — a knight, an
 archer, an ember mage, a lantern healer, and a lance rider — cross the
 Ashen Vale through three missions to rout Ashlord Vex and relight the cold
